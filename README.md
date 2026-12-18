@@ -57,7 +57,3 @@ Jalankan **Restart & Run All**. Notebook membaca data dari `../data/` dan menyim
 Model terbaik: hidden layer (64, 32), ReLU, alpha 0,01, 330 epoch. Model mengungguli baseline, tetapi performanya terbatas karena korelasi fitur dengan target sangat lemah (|r| ≤ 0,0337).
 
 Notebook juga berisi **verifikasi NumPy** dari hitung manual ANN 2-2-1 (1 iterasi backpropagation), dan hasilnya identik dengan perhitungan manual di lembar jawaban.
-
-## Penggunaan AI
-
-Pengerjaan project ini dibantu AI (Claude) untuk penyusunan kode, perhitungan, dan draf penjelasan. Rincian pemanfaatannya dilaporkan di lembar jawaban UAS.
